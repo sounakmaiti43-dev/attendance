@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance</string>
+    <string name="widget_description">This semester\'s attendance at a glance, with how many classes you can still skip.</string>
+</resources>
